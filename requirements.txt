@@ -1,5 +1,6 @@
-langchain
+langchain>=0.1
 langgraph
 langchain_openai
 streamlit
 streamlit-chat
+langchain-community>=0.0.20
