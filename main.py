@@ -5,7 +5,7 @@ import streamlit as st
 from streamlit_chat import message
 
 from langgraph.prebuilt import create_react_agent
-from langchain.chat_models import init_chat_model
+from langchain_community.chat_models import init_chat_model
 from langgraph.checkpoint.memory import MemorySaver
 
 def load_agent():
