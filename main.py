@@ -20,7 +20,7 @@ def load_agent():
     graph = create_react_agent(
         llm,
         tools=tools,
-        state_modifier=prompt,
+        prompt=prompt,
         checkpointer=checkpointer
     )
     return graph
